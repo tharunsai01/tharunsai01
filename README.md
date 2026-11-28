@@ -2,8 +2,6 @@
 
 <a href="https://www.linkedin.com/in/kandunuri-tharun-sai"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a> <a href="mailto:kandunuritharunsai@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a> <a href="https://github.com/tharunsai01"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a> <a href="https://tharunsai-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 
-<br/> <img src="https://komarev.com/ghpvc/?username=tharunsai01&label=PROFILE%20VIEWS&color=00f5d4&style=flat-square&labelColor=0f0c29"/> <img src="https://img.shields.io/github/followers/tharunsai01?label=FOLLOWERS&style=flat-square&color=7b2ff7&labelColor=0f0c29&logo=github"/>
-
 <br/><br/>
 
 About • Tech Stack • Projects • Certifications • Leadership • Connect
